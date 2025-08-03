@@ -1,0 +1,25 @@
+# ====== React / Node.js ======
+/frontend/node_modules/
+/frontend/build/
+/frontend/.env
+
+# ====== Java / Spring Boot ======
+/backend/target/
+/backend/.classpath
+/backend/.project
+/backend/.settings/
+/backend/*.iml
+
+# ====== IDE and Editor Files ======
+.idea/
+.vscode/
+*.iml
+*.class
+*.log
+
+# ====== System Files ======
+.DS_Store
+Thumbs.db
+
+# ====== Env Files ======
+.env

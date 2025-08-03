@@ -1,0 +1,19 @@
+.order-history {
+  margin-top: 30px;
+  padding: 20px;
+  background-color: #eef2f7;
+  border-radius: 10px;
+}
+
+.order-history table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.order-history th,
+.order-history td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: center;
+}
