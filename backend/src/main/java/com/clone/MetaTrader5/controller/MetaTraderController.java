@@ -1,38 +1,25 @@
 package com.clone.MetaTrader5.controller;
 
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.RequestBody;
+import org.springframework.web.bind.annotation.RequestHeader;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RestController;
+
 import com.clone.MetaTrader5.DTO.LoginDTO;
 import com.clone.MetaTrader5.DTO.OrderDTO;
 import com.clone.MetaTrader5.DTO.UserDTO;
-import com.clone.MetaTrader5.model.Demo;
 import com.clone.MetaTrader5.service.MetaTraderService;
-import jakarta.servlet.http.HttpServlet;
-import jakarta.servlet.http.HttpServletRequest;
-import org.springframework.beans.factory.annotation.Autowired;
-import org.springframework.http.ResponseEntity;
-import org.springframework.security.web.csrf.CsrfToken;
-import org.springframework.web.bind.annotation.*;
-
-import java.security.Principal;
 
 @RestController
 @RequestMapping
 public class MetaTraderController {
     @Autowired
     private MetaTraderService service;
-    @GetMapping("/orders")
-    public String orders(){
-        return "This is the order page";
-    }
-
-    @PostMapping("/name")
-    public String name(@RequestBody Demo demo){
-        return demo.getName();
-    }
-
-    @GetMapping("/csrf-token")
-    public CsrfToken getToken(HttpServletRequest request){
-        return (CsrfToken) request.getAttribute("_csrf");
-    }
+    
 
     @PostMapping("/register")
     public ResponseEntity<?> registerUser(@RequestBody UserDTO request){
